@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nefertari-JM | KEMET — Electrical Switches, Breakers &amp; Supplies</title>
+  <link rel="icon" type="image/png" href="assets/nefertari-jm-only.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= Full-Width Edge Header ================= -->
+  <header class="site-header">
+    <div class="header-edge">
+      <button type="button" class="brand" data-tab-target="overview" aria-label="Nefertari-JM | KEMET">
+        <img src="assets/nefertari-kemet-logo.png" alt="Nefertari-JM | KEMET" class="brand-img" width="145" height="42" />
+      </button>
+
+      <nav class="primary-tabs" id="primaryTabBar" role="tablist" aria-label="Primary sections">
+        <button type="button" class="primary-tab is-active" role="tab" aria-selected="true" data-tab="overview" data-i18n="tabOverview">Overview</button>
+        <button type="button" class="primary-tab" role="tab" aria-selected="false" data-tab="products" data-i18n="tabProducts">Products</button>
+        <button type="button" class="primary-tab" role="tab" aria-selected="false" data-tab="heritage" data-i18n="tabHeritage">About KEMET</button>
+        <button type="button" class="primary-tab" role="tab" aria-selected="false" data-tab="contact" data-i18n="tabContact">Contact</button>
+        <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="langBtn" class="lang-link">العربية</button>
+        <button type="button" class="btn btn-sm btn-brass" data-tab-target="contact" data-i18n="headerCta">Request a submittal</button>
+        <button type="button" id="mobileMenuBtn" class="menu-btn" aria-label="Menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <button type="button" class="mobile-tab-btn is-active" data-tab="overview" data-i18n="tabOverview">Overview</button>
+      <button type="button" class="mobile-tab-btn" data-tab="products" data-i18n="tabProducts">Products</button>
+      <button type="button" class="mobile-tab-btn" data-tab="heritage" data-i18n="tabHeritage">About KEMET</button>
+      <button type="button" class="mobile-tab-btn" data-tab="contact" data-i18n="tabContact">Contact</button>
+    </div>
+  </header>
+
+  <main class="main-stage">
+    <!-- ================= 1. Overview ================= -->
+    <section id="panel-overview" class="tab-panel is-visible is-entered" role="tabpanel">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title" data-i18n="heroTitle">
+              Protection for every circuit, from switchboard to socket
+            </h1>
+            <p class="hero-sub" data-i18n="heroSub">
+              KEMET switches and sockets, circuit breakers, electrical wires and distribution panels—manufactured and supplied in Egypt to Egyptian and European IEC standards
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-lg btn-brass" data-tab-target="products" data-i18n="heroPrimary">Browse products &amp; prices</button>
+              <button type="button" class="btn btn-lg btn-quiet" data-tab-target="heritage" data-i18n="heroSecondary">About KEMET</button>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img
+              src="assets/breaker-module.jpg"
+              alt="Nefertari-JM three-pole MCCB and two-pole MCB in slate grey with brushed brass toggles"
+              class="hero-photo"
+              width="1152"
+              height="864"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Neat, Structured 4-Category Buyer Showcase -->
+      <div class="categories-band">
+        <div class="container">
+          <div class="band-head">
+            <div>
+              <h2 class="section-title" data-i18n="catSectionTitle">Shop by product category</h2>
+              <p class="band-sub" data-i18n="catSectionSub">Direct access to KEMET and Nefertari-JM product lines with indicative unit pricing</p>
+            </div>
+            <button type="button" class="text-link" data-tab-target="products">
+              <span data-i18n="catViewAll">View all 12 products</span>
+              <svg class="icon-directional" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+            </button>
+          </div>
+
+          <div class="category-grid" id="overviewCategoryGrid">
+            <!-- Rendered cleanly by app.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Official 3 Nefertari-JM Divisions from nefertari-jm.com -->
+      <div class="container divisions-band">
+        <div class="band-head">
+          <div>
+            <h2 class="section-title" data-i18n="divTitle">Three integrated divisions under Nefertari-JM</h2>
+            <p class="band-sub" data-i18n="divSub">Local manufacturing, direct electrical supply and project contracting within Square Group</p>
+          </div>
+        </div>
+
+        <div class="division-grid">
+          <article class="division-col">
+            <span class="division-num mono">01</span>
+            <h3 class="division-name" data-i18n="div1Title">Nefertari Manufacture</h3>
+            <p class="division-desc" data-i18n="div1Desc">
+              Manufactures KEMET electrical switches and sockets—alongside certified Legrand and Bticino production lines—plus distribution boards, ATS panels and lighting poles for local and export markets.
+            </p>
+            <button type="button" class="text-link" data-jump-cat="switches">
+              <span data-i18n="div1Action">View switches &amp; sockets</span>
+              <svg class="icon-directional" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+            </button>
+          </article>
+
+          <article class="division-col">
+            <span class="division-num mono">02</span>
+            <h3 class="division-name" data-i18n="div2Title">Nefertari Electrical Supplies</h3>
+            <p class="division-desc" data-i18n="div2Desc">
+              Supplies miniature, molded-case, residual-current and air circuit breakers, contactors, copper wires and cables, wiring accessories and uninterruptible power supplies (UPS).
+            </p>
+            <button type="button" class="text-link" data-jump-cat="breakers">
+              <span data-i18n="div2Action">View breakers &amp; supplies</span>
+              <svg class="icon-directional" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+            </button>
+          </article>
+
+          <article class="division-col">
+            <span class="division-num mono">03</span>
+            <h3 class="division-name" data-i18n="div3Title">Nefertari Electrical Contracting</h3>
+            <p class="division-desc" data-i18n="div3Desc">
+              Delivers main distribution boards (MDBs), motor control centers (MCCs), variable speed drive (VSD) panels, infrastructure installations and light-current fire, CCTV, network and audio systems.
+            </p>
+            <button type="button" class="text-link" data-tab-target="contact">
+              <span data-i18n="div3Action">Request a project quote</span>
+              <svg class="icon-directional" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. Products (Simple Buyer Catalog + Mock Prices) ================= -->
+    <section id="panel-products" class="tab-panel" role="tabpanel">
+      <div class="container panel-band">
+        <div class="catalog-header">
+          <div>
+            <h2 class="page-title" data-i18n="prodTitle">Products and unit prices</h2>
+            <p class="page-sub" data-i18n="prodSub">Indicative sample prices in Egyptian Pounds (EGP, excl. VAT) — add items to build a quick quote request</p>
+          </div>
+          <span class="catalog-count mono" id="prodCountBadge">12 items</span>
+        </div>
+
+        <div class="toolbar">
+          <div class="segmented" id="filterPills" role="group" aria-label="Filter product categories">
+            <button type="button" class="filter-pill is-active" data-filter="all" data-i18n="fAll">All products</button>
+            <button type="button" class="filter-pill" data-filter="switches" data-i18n="fSwitches">Switches &amp; sockets</button>
+            <button type="button" class="filter-pill" data-filter="breakers" data-i18n="fBreakers">Circuit breakers</button>
+            <button type="button" class="filter-pill" data-filter="panels" data-i18n="fPanels">Panels &amp; boxes</button>
+            <button type="button" class="filter-pill" data-filter="supplies" data-i18n="fSupplies">Wires &amp; UPS</button>
+          </div>
+
+          <label class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <input id="skuSearch" type="search" placeholder="Search item, rating or code" aria-label="Search products" />
+          </label>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+
+      <!-- Sticky Buyer Quote Bar (appears when buyer adds items) -->
+      <div class="quote-bar" id="quoteBar" hidden>
+        <div class="container quote-bar-inner">
+          <div class="quote-bar-summary">
+            <span class="quote-count mono" id="quoteBarCount">0 items</span>
+            <span class="quote-sep" aria-hidden="true">·</span>
+            <span class="quote-total mono" id="quoteBarTotal">EGP 0</span>
+          </div>
+          <div class="quote-bar-actions">
+            <button type="button" class="btn btn-sm btn-quiet-dark" id="clearQuoteBtn" data-i18n="quoteClear">Clear</button>
+            <button type="button" class="btn btn-sm btn-brass" id="proceedQuoteBtn" data-i18n="quoteProceed">Send quote request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. About KEMET / Heritage ================= -->
+    <section id="panel-heritage" class="tab-panel" role="tabpanel">
+      <div class="heritage-band">
+        <div class="container heritage-grid">
+          <div class="heritage-emblem">
+            <img src="assets/nefertari-kemet-logo.png" alt="Nefertari-JM | KEMET emblem" width="1983" height="578" />
+            <span class="meta mono" data-i18n="herKicker">Square Group · KEMET joint venture</span>
+          </div>
+
+          <div class="heritage-copy">
+            <h2 class="page-title" data-i18n="herTitle">Egyptian manufacturing, backed by international testing</h2>
+
+            <div class="timeline" role="tablist">
+              <button type="button" class="tl-tab is-active" data-tl="2011"><span class="tl-dot"></span><span class="mono">2011</span></button>
+              <button type="button" class="tl-tab" data-tl="2015"><span class="tl-dot"></span><span class="mono">2015</span></button>
+              <button type="button" class="tl-tab" data-tl="now"><span class="tl-dot"></span><span data-i18n="tlToday">Today</span></button>
+            </div>
+
+            <p id="tlText" class="tl-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container panel-band">
+        <div class="facts">
+          <article class="fact">
+            <span class="meta mono" data-i18n="cBox1Tag">Manufacturing</span>
+            <h3 data-i18n="cBox1Title">KEMET &amp; global brand assembly</h3>
+            <p data-i18n="cBox1Desc">In-house manufacturing of KEMET switches and sockets alongside certified assembly lines for Legrand and Bticino</p>
+          </article>
+          <article class="fact">
+            <span class="meta mono" data-i18n="cBox2Tag">Standards</span>
+            <h3 data-i18n="cBox2Title">Egyptian and European compliance</h3>
+            <p data-i18n="cBox2Desc">Products engineered and tested to conform with Egyptian specifications (ES) and European IEC standards</p>
+          </article>
+          <article class="fact">
+            <span class="meta mono" data-i18n="cBox3Tag">Verification</span>
+            <h3 data-i18n="cBox3Title">International testing labs</h3>
+            <p data-i18n="cBox3Desc">Certified by accredited international testing laboratories for electrical safety and thermal durability</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. Contact ================= -->
+    <section id="panel-contact" class="tab-panel" role="tabpanel">
+      <div class="container panel-band">
+        <div class="contact-grid">
+          <div class="desk">
+            <h2 class="page-title" data-i18n="cntTitle">Contact sales and technical support</h2>
+            <p class="page-sub" data-i18n="cntDesc">Order from our product catalog, request wholesale contractor pricing or ask for technical datasheets and finish samples</p>
+
+            <dl class="spec-rows is-roomy">
+              <div class="spec-row"><dt data-i18n="cntRow1">Industrial group</dt><dd data-i18n="cntGroupVal">Square Group · KEMET</dd></div>
+              <div class="spec-row"><dt data-i18n="cntRowSales">Sales desk</dt><dd><a class="ink-link" href="mailto:sales@nefertari-jm.com" dir="ltr">sales@nefertari-jm.com</a></dd></div>
+              <div class="spec-row"><dt data-i18n="cntRowInfo">General inquiries</dt><dd><a class="ink-link" href="mailto:info@nefertari-jm.com" dir="ltr">info@nefertari-jm.com</a></dd></div>
+              <div class="spec-row"><dt data-i18n="cntRow2">Location</dt><dd data-i18n="cntLoc">Egypt</dd></div>
+              <div class="spec-row"><dt data-i18n="cntRow3">Official website</dt><dd><a class="ink-link" href="https://nefertari-jm.com" target="_blank" rel="noopener" dir="ltr">nefertari-jm.com</a></dd></div>
+            </dl>
+          </div>
+
+          <div class="form-card">
+            <h3 data-i18n="formTitle">Request a quote or submittal</h3>
+            <p class="meta" data-i18n="formNote">Items added from the Products page appear below automatically</p>
+
+            <form id="submittalForm" class="form-grid">
+              <div class="field">
+                <label for="fName" data-i18n="fName">Name or company</label>
+                <input id="fName" type="text" required placeholder="Company, contractor or buyer name" />
+              </div>
+              <div class="field">
+                <label for="fEmail" data-i18n="fEmail">Email or phone</label>
+                <input id="fEmail" type="text" dir="ltr" required placeholder="name@company.com / +20 10..." />
+              </div>
+              <div class="field">
+                <label for="fType" data-i18n="fType">Inquiry type</label>
+                <select id="fType">
+                  <option value="order" data-i18n="opt1">Product quote &amp; order pricing</option>
+                  <option value="samples" data-i18n="opt2">KEMET switches &amp; finish samples</option>
+                  <option value="panels" data-i18n="opt3">Custom MDB / MCC / ATS panel build</option>
+                  <option value="submittal" data-i18n="opt4">Technical datasheets &amp; submittals</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fDetails" data-i18n="fDetails">Requested items or quantities</label>
+                <textarea id="fDetails" rows="5" placeholder="Select items from the Products tab or list quantities here"></textarea>
+              </div>
+              <button type="submit" class="btn btn-lg btn-brass" data-i18n="fSubmit">Send request</button>
+              <div id="formSuccess" class="form-success" data-i18n="fSuccess">Request recorded in this preview. Connect this form to sales@nefertari-jm.com when publishing.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer class="site-footer">
+    <div class="header-edge">
+      <div class="footer-row">
+        <img src="assets/nefertari-kemet-logo.png" alt="Nefertari-JM | KEMET" class="footer-logo" width="124" height="36" />
+        <nav class="footer-links">
+          <button type="button" data-tab-target="overview" data-i18n="tabOverview">Overview</button>
+          <button type="button" data-tab-target="products" data-i18n="tabProducts">Products</button>
+          <button type="button" data-tab-target="heritage" data-i18n="tabHeritage">About KEMET</button>
+          <button type="button" data-tab-target="contact" data-i18n="tabContact">Contact</button>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footLeft">Nefertari-JM | KEMET, a Square Group company</span>
+        <span class="motto" data-i18n="footRight">Your safety comes first</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
